@@ -1,0 +1,3 @@
+Seus arquivos foram criptografados!
+Para recuperá-los, envie 1 Bitcoin para o endereço XYZ.
+Depois de enviar o pagamento, mande o comprovante e enviaremos a chave de recuperação
